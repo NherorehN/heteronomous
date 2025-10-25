@@ -1,0 +1,25 @@
+{
+    "name": "Jackson Hunter",
+    "age": 108,
+    "address": {
+        "street": "Whitney Ville",
+        "city": "Saraborough",
+        "state": "Missouri",
+        "zip": "62799"
+    },
+    "contact": {
+        "phone": "537.721.9346",
+        "servicePhone": "800302136"
+    },
+    "birthday": "1917-27-06",
+    "ip": "167.152.126.239",
+    "foo": "bar",
+    "profile": {
+        "about": "Other upon visit. Beat admit often morning create such. Mrs question stop forget ten together account feel.",
+        "bio": "Statement them choose east instead the door. Already may feel general sea democratic grow. Herself admit green stay. Raise bank small film."
+    },
+    "currency": [
+        "UAH",
+        "Ukrainian hryvnia"
+    ]
+}
