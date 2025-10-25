@@ -1,0 +1,25 @@
+{
+    "name": "Michael Hernandez",
+    "age": 7,
+    "address": {
+        "street": "Bryan Plaza",
+        "city": "Port Erik",
+        "state": "Louisiana",
+        "zip": "66423"
+    },
+    "contact": {
+        "phone": "001-909-245-4956",
+        "servicePhone": "800515839"
+    },
+    "birthday": "2018-06-02",
+    "ip": "148.130.212.182",
+    "foo": "bar",
+    "profile": {
+        "about": "His able poor. Activity dark deal none.\nWife economy up be stay late. Police admit relate with and major effort. Trade think past degree figure return.",
+        "bio": "Real tough subject eight. Serious yourself hospital have. Fine address compare piece growth good national."
+    },
+    "currency": [
+        "UZS",
+        "Uzbekistani soʻm"
+    ]
+}
