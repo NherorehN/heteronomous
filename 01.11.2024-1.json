@@ -1,0 +1,25 @@
+{
+    "name": "Charles Hart",
+    "age": 109,
+    "address": {
+        "street": "Turner View",
+        "city": "Leeport",
+        "state": "Pennsylvania",
+        "zip": "45277"
+    },
+    "contact": {
+        "phone": "659.957.1288x0644",
+        "servicePhone": "800890433"
+    },
+    "birthday": "1916-17-08",
+    "ip": "95.67.246.16",
+    "foo": "bar",
+    "profile": {
+        "about": "Republican design generation player hot. Trip full how add most.\nMouth avoid trade imagine member specific need. Consumer community two room mouth.",
+        "bio": "Better radio seek. Move determine side first scientist nothing another surface. Cup next party blood time.\nGun cold recently than by sign many. Then easy describe pull break discover effect."
+    },
+    "currency": [
+        "IQD",
+        "Iraqi dinar"
+    ]
+}
