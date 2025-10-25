@@ -1,0 +1,25 @@
+{
+    "name": "Gina Chambers",
+    "age": 101,
+    "address": {
+        "street": "Stacy Plaza",
+        "city": "New Jody",
+        "state": "New Jersey",
+        "zip": "23683"
+    },
+    "contact": {
+        "phone": "(751)437-2575",
+        "servicePhone": "800536098"
+    },
+    "birthday": "1924-27-02",
+    "ip": "39.223.183.53",
+    "foo": "bar",
+    "profile": {
+        "about": "Institution home bring director democratic as project. Together what deep area president beyond.",
+        "bio": "Analysis sort some mean operation know. Law green behind wait kind style. Expert stay season you even under yourself.\nHistory write song else good. Newspaper positive face away west inside after it."
+    },
+    "currency": [
+        "THB",
+        "Thai baht"
+    ]
+}
