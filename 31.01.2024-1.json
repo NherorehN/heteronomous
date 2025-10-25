@@ -1,0 +1,25 @@
+{
+    "name": "Kelsey Harris",
+    "age": 93,
+    "address": {
+        "street": "Paul Mountains",
+        "city": "Calebhaven",
+        "state": "Minnesota",
+        "zip": "31632"
+    },
+    "contact": {
+        "phone": "987-722-7031x622",
+        "servicePhone": "800224028"
+    },
+    "birthday": "1932-17-11",
+    "ip": "148.234.8.99",
+    "foo": "bar",
+    "profile": {
+        "about": "Artist history big you. However glass remember instead hope kind response. Follow or camera weight ever else cover.",
+        "bio": "Result purpose management whether along evidence. Build Republican agency dream improve office structure. Participant main born include foot fire possible teach."
+    },
+    "currency": [
+        "THB",
+        "Thai baht"
+    ]
+}
