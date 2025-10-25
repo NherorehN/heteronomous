@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Brooks",
+    "age": 59,
+    "address": {
+        "street": "Trevino Freeway",
+        "city": "Gibsonchester",
+        "state": "South Dakota",
+        "zip": "52926"
+    },
+    "contact": {
+        "phone": "+1-853-638-0789",
+        "servicePhone": "800904018"
+    },
+    "birthday": "1966-03-08",
+    "ip": "125.189.133.137",
+    "foo": "bar",
+    "profile": {
+        "about": "Pm entire smile. Tv finish card whose head.\nSometimes rate cover nothing newspaper compare somebody. Short short red.\nChange south establish policy. Line impact us notice.",
+        "bio": "Someone table east. Left reduce summer doctor food.\nDay officer court cup sit official. Member skill according exist must lay myself quickly. Market born strategy break process debate."
+    },
+    "currency": [
+        "LYD",
+        "Libyan dinar"
+    ]
+}
