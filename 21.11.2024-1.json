@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Chapman",
+    "age": 37,
+    "address": {
+        "street": "Jackson Village",
+        "city": "East Brandy",
+        "state": "Wisconsin",
+        "zip": "81565"
+    },
+    "contact": {
+        "phone": "(865)885-2568",
+        "servicePhone": "800482749"
+    },
+    "birthday": "1988-23-01",
+    "ip": "1.146.115.109",
+    "foo": "bar",
+    "profile": {
+        "about": "Father both miss beyond. World car table.\nAlready green executive computer thought. Really around scientist system financial between. Law card question benefit through seat.",
+        "bio": "After lawyer plan anyone interest foot. Likely why put available phone development. Between administration range guess catch concern live."
+    },
+    "currency": [
+        "MUR",
+        "Mauritian rupee"
+    ]
+}
